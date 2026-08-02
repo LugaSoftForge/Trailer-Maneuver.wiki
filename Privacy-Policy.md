@@ -15,7 +15,7 @@ Download und Installation laufen über den Apple App Store – Apple verarbeitet
 
 Ändert sich der Funktionsumfang der App (z. B. Werbung, Cloud-Speicherung, Accounts), wird diese Erklärung entsprechend aktualisiert.
 
-Русский
+# Русский
 
 Trailer Maneuver не собирает персональные данные. Приложение не содержит рекламы, средств отслеживания/аналитики и учётных записей пользователей. Игровой прогресс и лучшие результаты сохраняются исключительно локально на вашем устройстве и никогда не передаются нам или третьим лицам; при удалении приложения эти данные также удаляются. Приложение не запрашивает особых разрешений устройства (например, геолокация, камера, контакты).
 
