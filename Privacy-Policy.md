@@ -23,5 +23,5 @@ Trailer Maneuver не собирает персональные данные. П
 
 Если функциональность приложения изменится (например, появится реклама, облачное хранение, учётные записи), эта политика конфиденциальности будет соответствующим образом обновлена.
 
-Contact
-# Oskar Schaffner [museen_apropos.1i@icloud.com](mailto:museen_apropos.1i@icloud.com)
+# Contact
+Oskar Schaffner [museen_apropos.1i@icloud.com](mailto:museen_apropos.1i@icloud.com)
