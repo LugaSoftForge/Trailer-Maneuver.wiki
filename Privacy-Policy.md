@@ -1,6 +1,6 @@
 # English
 
-Trailer Maneuver works without a user account, without advertising and without any analytics or tracking services. The app requests no special device permissions (e.g. location, camera, contacts) and shares no data with third parties. Game progress, times and best scores are stored exclusively on your device; they are never transmitted to us and are removed when you delete the app.
+Trailer Maneuver works without a user account, without advertising and without third-party analytics or tracking services. The only measurement is our own, anonymous count of level starts described below.
 
 Time-limited event levels are downloaded from our server trailer-maneuver.schaffner.app. Your device necessarily transmits its IP address to do so. It is not logged: access logs are switched off at our host, so the address is neither stored nor evaluated.
 
@@ -19,7 +19,7 @@ If the app's functionality changes (e.g. advertising, accounts), this privacy po
 
 # Deutsch
 
-Trailer Maneuver kommt ohne Nutzerkonto, ohne Werbung und ohne Analyse- oder Tracking-Dienste aus. Die App fordert keine besonderen Geräteberechtigungen an (z. B. Standort, Kamera, Kontakte) und gibt keine Daten an Dritte weiter. Spielfortschritt, Zeiten und Bestwerte werden ausschließlich lokal auf deinem Gerät gespeichert; sie werden nicht an uns übermittelt und beim Löschen der App mit entfernt.
+Trailer Maneuver kommt ohne Nutzerkonto, ohne Werbung und ohne Analyse- oder Tracking-Dienste Dritter aus. Gemessen wird ausschließlich das, was unten beschrieben ist: die anonyme Zählung der Levelstarts.
 
 Zeitlich begrenzte Eventlevel lädt die App von unserem Server trailer-maneuver.schaffner.app. Dabei überträgt dein Gerät technisch bedingt seine IP-Adresse. Sie wird nicht protokolliert: Zugriffsprotokolle sind bei unserem Hoster abgeschaltet, die Adresse wird also weder gespeichert noch ausgewertet.
 
@@ -38,7 +38,7 @@ Download und Installation laufen über den Apple App Store – Apple verarbeitet
 
 # Русский
 
-Trailer Maneuver работает без учётной записи, без рекламы и без каких-либо средств аналитики или отслеживания. Приложение не запрашивает особых разрешений устройства (например, геолокация, камера, контакты) и не передаёт данные третьим лицам. Игровой прогресс, время и лучшие результаты сохраняются исключительно локально на вашем устройстве; они не передаются нам и удаляются вместе с приложением.
+Trailer Maneuver работает без учётной записи, без рекламы и без сторонних сервисов аналитики или отслеживания. Единственное измерение — наш собственный анонимный подсчёт запусков уровней, описанный ниже.
 
 Ограниченные по времени событийные уровни приложение загружает с нашего сервера trailer-maneuver.schaffner.app. При этом ваше устройство по техническим причинам передаёт свой IP-адрес. Он не протоколируется: журналы доступа у нашего хостинг-провайдера отключены, поэтому адрес не сохраняется и не анализируется.
 
