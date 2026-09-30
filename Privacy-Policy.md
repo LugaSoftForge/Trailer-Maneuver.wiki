@@ -81,4 +81,4 @@ https://www.apple.com/legal/privacy/de-ww/
 # Contact / Kontakt
 
 Oskar Schaffner
-[[museen_apropos.1i@icloud.com](mailto:museen_apropos.1i@icloud.com)](mailto:museen_apropos.1i@icloud.com)
+[[museen_apropos.1i@icloud.com](mailto:museen_apropos.1i@icloud.com)]
