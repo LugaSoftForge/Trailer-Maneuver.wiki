@@ -4,7 +4,7 @@ Trailer Maneuver works without a user account, without advertising and without t
 
 Game progress, times and best scores for the regular game modes are stored exclusively on your device. They are not transmitted to us and are removed when you delete the app.
 
-Time-limited event levels are downloaded from our server at trailer-maneuver.schaffner.app. Your device necessarily transmits its IP address to the server to establish the connection. We do not use the IP address for tracking, analysis or identification, and we do not retain it in our own access logs. Access logging is disabled at our hosting provider for this service.
+Time-limited event levels are downloaded from our server. Your device necessarily transmits its IP address to the server to establish the connection. We do not use the IP address for tracking, analysis or identification, and we do not retain it in our own access logs. Access logging is disabled at our hosting provider for this service.
 
 When a level starts, the app reports that a level was started on that day. For event levels, it additionally reports which event level was started. All other levels (campaign and free roam) are counted together under a single collective entry. Only daily totals are stored.
 
@@ -44,7 +44,7 @@ Trailer Maneuver kommt ohne Nutzerkonto, ohne Werbung und ohne Analyse- oder Tra
 
 Spielfortschritt, Zeiten und Bestwerte der regulären Spielmodi werden ausschließlich lokal auf dem Gerät gespeichert. Sie werden nicht an uns übermittelt und beim Löschen der App entfernt.
 
-Zeitlich begrenzte Eventlevel lädt die App von unserem Server unter trailer-maneuver.schaffner.app. Dabei überträgt das Gerät technisch bedingt seine IP-Adresse an den Server, um die Verbindung herzustellen. Wir verwenden die IP-Adresse nicht für Tracking, Analyse oder Identifizierung und speichern sie nicht in eigenen Zugriffsprotokollen. Die Zugriffsprotokollierung ist bei unserem Hoster für diesen Dienst deaktiviert.
+Zeitlich begrenzte Eventlevel lädt die App von unserem Server. Dabei überträgt das Gerät technisch bedingt seine IP-Adresse an den Server, um die Verbindung herzustellen. Wir verwenden die IP-Adresse nicht für Tracking, Analyse oder Identifizierung und speichern sie nicht in eigenen Zugriffsprotokollen. Die Zugriffsprotokollierung ist bei unserem Hoster für diesen Dienst deaktiviert.
 
 Beim Start eines Levels meldet die App, dass an diesem Tag ein Level gestartet wurde. Bei Eventleveln wird zusätzlich mitgeteilt, welches Eventlevel gestartet wurde. Alle übrigen Level (Kampagne und freie Fahrt) werden unter einem gemeinsamen Sammeleintrag erfasst. Gespeichert werden ausschließlich die Summen pro Tag.
 
